@@ -22,7 +22,7 @@ Aplicación web CRUD desarrollada con HTML, CSS y JavaScript que permite crear, 
 1. Descarga o clona el repositorio:
 
 ```bash
-git clone https://github.com/TU-USUARIO/crud-productos.git
+git clone https://github.com/BrigithLongas08/crud-productos.git
 ```
 
 2. Ingresa a la carpeta del proyecto:
